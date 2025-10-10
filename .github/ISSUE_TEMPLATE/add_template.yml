@@ -1,0 +1,22 @@
+name: Add template
+description: Propose a new agent template
+title: "Add: <repo-name>"
+labels: ["template"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub repo URL
+      placeholder: "https://github.com/owner/repo"
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: One-line value prop
+      placeholder: "What does this template enable?"
+  - type: input
+    id: tags
+    attributes:
+      label: Tags
+      placeholder: "Lang: TS | SDK: OpenAI | Domain: Support"
