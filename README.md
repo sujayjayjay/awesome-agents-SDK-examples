@@ -35,7 +35,7 @@ Add items like this:
 - _Add items here_
 
 ## Evaluation / Deploy / Ops
-- _Add items here_
+- **OpenAI Agents SDK measurement example** — Uses a trace processor to measure model calls before and after a tool call. *(Lang: Python | SDK: OpenAI Agents | Domain: Evaluation)* — [GitHub](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/openai-agents) · [Quickstart](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/openai-agents#quickstart)
 
 ## Learning Resources
 - _Add items here_
